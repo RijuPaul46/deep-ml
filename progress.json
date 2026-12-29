@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T22:11:02.867Z",
+  "generated_at": "2026-12-29T14:52:44.719Z",
   "items": {
     "problem:801": {
       "kind": "problem",
@@ -312,6 +312,19 @@
       "last_pushed_at": "2026-12-28T22:11:01.282Z",
       "language": "python",
       "lines": 16
+    },
+    "intuition:stacking-straight-lines": {
+      "kind": "intuition",
+      "id": "stacking-straight-lines",
+      "title": "Stacking straight lines",
+      "difficulty": "easy",
+      "category": "Inside a neural network",
+      "url": "https://www.deep-ml.com/intuition/stacking-straight-lines",
+      "path": "intuition/stacking-straight-lines-stacking-straight-lines",
+      "first_solved_at": "2026-12-29T14:52:40.567Z",
+      "last_pushed_at": "2026-12-29T14:52:40.567Z",
+      "language": "python",
+      "lines": 8
     }
   }
 }
